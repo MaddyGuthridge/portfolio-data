@@ -2,6 +2,12 @@
   "name": "Minifolio",
   "shortName": null,
   "description": "The content management system that powers my portfolio website",
+  "timeCreated": 1747668178,
+  "timeEdited": 1747668178,
+  "readme": "README.md",
+  "article": false,
+  "author": null,
+  "feed": null,
   "icon": "minifolio.png",
   "banner": null,
   "color": "#2261da",
@@ -63,7 +69,7 @@
       "label": null,
       "info": {
         "provider": "docker",
-        "id": "maddyguthridge/minifolio"
+        "id": "ghcr.io/maddyguthridge/minifolio"
       }
     }
   ],
@@ -75,11 +81,5 @@
       "Portfolio",
       "Minifolio"
     ]
-  },
-  "readme": "README.md",
-  "author": null,
-  "timeCreated": 1747668178,
-  "timeEdited": 1747668178,
-  "article": false,
-  "feed": null
+  }
 }

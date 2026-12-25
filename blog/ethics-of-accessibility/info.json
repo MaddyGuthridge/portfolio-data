@@ -1,0 +1,43 @@
+{
+  "name": "The ethics of accessibility; in games as in real life",
+  "shortName": null,
+  "description": "December 26th, 2026",
+  "timeCreated": 1798206592,
+  "timeEdited": 1798206592,
+  "readme": "README.md",
+  "article": true,
+  "author": null,
+  "feed": null,
+  "icon": null,
+  "banner": "screen banner.png",
+  "color": "#ff5bf8",
+  "sections": [
+    {
+      "type": "links",
+      "label": "Tags",
+      "style": "chip",
+      "items": [
+        "/blog/tags/accessibility"
+      ]
+    }
+  ],
+  "children": [],
+  "filters": [],
+  "seo": {
+    "description": "Accessibility isn't always easy, and this is especially true in competitive video games. In this essay, Maddy explores the impact and ethics of a challenging accessibility issue in Splatoon 3.",
+    "keywords": [
+      "The ethics of accessibility",
+      "Splatoon",
+      "Splatoon 3",
+      "Splattercolor Screen",
+      "Competitive gaming",
+      "Sendou.ink",
+      "Accessibility",
+      "Inclusivity",
+      "Disability",
+      "Ethics",
+      "Gaming",
+      "Video games"
+    ]
+  }
+}

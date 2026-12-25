@@ -30,6 +30,7 @@
     }
   ],
   "children": [
+    "ethics-of-accessibility",
     "two-halves",
     "scatterbrained-curiosity",
     "js-ecosystem-from-the-ground-up",
