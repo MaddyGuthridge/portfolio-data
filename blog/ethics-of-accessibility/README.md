@@ -104,7 +104,7 @@ According to this survey, almost 30% of respondents are sensitive to Screen in s
 
 [^2]: It should be noted that a lot of neurodivergent people see their conditions as both neurodivergence and as a disability. I personally subscribe to this perspective on my own condition. However, the community census asks about disability and neurodiversity separately. A lot of neurodiverse people commented that they were unsure how to answer about disability because of the neurodiversity question, and so I decided to count them separately, as I believed this would give more-accurate insights based on the way that respondents chose to answer the questions.
 
-While this chart specifically considers self-identification of disability, I believe that it is important to consider a [social model of disability](https://en.wikipedia.org/wiki/Social_model_of_disability), in which an impairment is distinct from the corresponding disability, and where a disability is instead a failure of society to accommodate that person's needs. For much of the remainder of this essay, I shall describe players who are sensitive to Screen as "disabled" because the usage of Screen in Splatoon fails to accommodate their accessibility needs. However, this does not necessarily indicate that those people are disabled outside of Splatoon, and I do not wish to thrust that label upon them outside this specific context. People should be free to self-identify with terms that describe them best. 
+While this chart specifically considers self-identification of disability, I believe that it is important to consider a [social model of disability](https://en.wikipedia.org/wiki/Social_model_of_disability), in which an impairment is distinct from the corresponding disability, and where a disability is instead a failure of society to accommodate that person's needs. For much of the remainder of this essay, I shall describe players who are sensitive to Screen as "disabled" because the usage of Screen in Splatoon fails to accommodate their accessibility needs. However, this does not necessarily indicate that those people are disabled outside of Splatoon, and I do not wish to thrust that label upon them outside this specific context. People should be free to self-identify with terms that describe them best.
 
 In addition, there is some level of correlation between player's sensitivity to Screen and their reported rating in "X Battles", the game's ranking system for highest-level players. Players who report greater sensitivity to screen tend to have a lower X Rank Power, which may be indicative of these players facing undue struggle due to the impact of the special[^3].
 
@@ -240,15 +240,15 @@ In addition, there is some level of correlation between player's sensitivity to 
 </table>
 </details>
 
-[^3]: 
+[^3]:
     Some may hypothesise that players who are adversely affected by Screen are inherently worse at Splatoon for unrelated reasons. To investigate this, I compared plots of X Rank power (where Screen cannot be banned) against LUTI division (where Screen can be banned), finding a similar spread in LUTI division at all levels aside from the very highest levels. However, due to the comparatively minuscule fraction of players with a reported LUTI division who are impacted by Screen, the lack of highest-level players is likely a result of a small sample size. As such, I am not compelled this theory. In addition, I wish to proactively express my distaste towards proponents of theories like this. Claims that disabled people are inherently worse than their fully-abled peers are often used disingenuously to advocate against disability inclusion in a way that fragments us and fights against the diversity that is widely-regarded to be the Splatoon community's greatest strength.
     ![[luti_vs_screen_sensitivity.png|A violin plot showing LUTI division in comparison with Screen sensitivity]]
 
     <details>
     <summary>Click for a detailed breakdown of the chart info</summary>
-    
+
     <em>LUTI Division by Splattercolor Screen Sensitivity</em>
-    
+
     <table>
       <thead>
         <tr>
@@ -378,7 +378,7 @@ Fortunately, despite the numerous issues, the overall impacts of this special ov
 
 ## Sendou and the Screen ban
 
-And now to introduce another aspect of competitive Splatoon: *Sendou.ink*. It is the main competitive hub for Splatoon, where tournaments and other events are organised. In response to the introduction of the Splattercolor Screen, they introduced a toggle allowing players to ban it for all Sendou-managed games. If any player had requested to ban it in a Sendou-managed game, then all players within that game would be forbidden from using weapon kits with Screen. While this ban did not apply to non-competitive Splatoon games, it did give impacted community members some much-needed reprise from the accessibility impacts of the special in competitive play.
+And now to introduce another aspect of competitive Splatoon: *Sendou.ink*. It is the main competitive hub for Splatoon, where tournaments and other events are organised. In response to the introduction of the Splattercolor Screen, they introduced a toggle allowing players to ban it for all Sendou-managed games. If any player had requested to ban it in a Sendou-managed game, then all players within that game would be forbidden from using weapon kits with Screen. While this ban did not apply to non-competitive Splatoon games, it did give impacted community members some much-needed reprieve from the accessibility impacts of the special in competitive play.
 
 Of particular note, I want to draw attention to some of the key aspects of this implementation that made it a good option for helping players to ensure their accessibility needs were met:
 
@@ -479,14 +479,14 @@ Fortunately, after significant community pushback, the development team decided 
 
 ![[sendou_ban_new.png|A screenshot of the new dialog for banning Screen on Sendou. It has a bold heading saying "Splattercolor Screen will be banned in all your matches: for you, your teammates and your opponents." It then lists banned weapons, warns "This setting is one-way. Once it is on, you and your teammates can't play these weapons either, and only the staff can turn it off.", then explains "Splattercolor Screen is disorienting by nature. For some people it is more than that and causes headaches or other physical symptoms. This setting exists for them."]]
 
-While this is clearly better than the initial proposal, my personal feelings on it are still mixed. It does a massively better job at communicating the purpose of the option, in a way that reminds me of [how the notoriously-challenging platformer Celeste communicates about its assist mode](https://youtu.be/NInNVEHj_G4), and the fact that a tournament organiser can't decide to ignore the accessibility needs of their players anymore is a significant positive. Unfortunately, it has the risk that players may miss the notification warning of the change, and the one-way nature of the toggle means that people cannot enable and disable the option easily as their needs change. For example, while I am very sensitive to the sound effects on some days, I can manage on others, and so given the option, would want to allow my teammates and opposition to pick Screen weapons on days where I would be able to manage it. To test whether my opinions aligned with the rest of the community, I designed and run a survey to gauge opinions on Splattercolor Screen and the changes to the ban [^4]. In particular it was intended to understand:
+While this is clearly better than the initial proposal, my personal feelings on it are still mixed. It does a massively better job at communicating the purpose of the option, in a way that reminds me of [how the notoriously-challenging platformer Celeste communicates about its assist mode](https://youtu.be/NInNVEHj_G4), and the fact that a tournament organiser can't decide to ignore the accessibility needs of their players anymore is a significant positive. Unfortunately, it has the risk that players may miss the notification warning of the change, and the one-way nature of the toggle means that people cannot enable and disable the option easily as their needs change. For example, while I am very sensitive to the sound effects on some days, I can manage on others, and so given the option, would want to allow my teammates and opposition to pick Screen weapons on days where I would be able to manage it. To test whether my opinions aligned with the rest of the community, I designed and run a survey to gauge opinions on Splattercolor Screen and the changes to the ban[^4]. In particular it was intended to understand:
 
 - Community opinions on Splattercolor Screen.
 - How the new banning system has impacted player decisions to ban the special.
 - How the new banning system impacted fairness of Sendou-managed games.
 - How the new banning system impacted accessibility of Sendou-managed games.
 
-In addition, this survey sought out detailed perspectives, some of which I have quoted in this article. For full information on this survey, please see this GitHub repo, linked in footnote [^4]. It includes the code I used for data analysis, and documentation on my survey's design.
+In addition, this survey sought out detailed perspectives, some of which I have quoted in this article. For full information on this survey, please see this GitHub repo, linked in footnote[^4]. It includes the code I used for data analysis, and documentation on my survey's design.
 
 [^4]: You can find further details on this survey, including the code I used for data analysis, and a selection of charts generated from the responses at [GitHub: MaddyGuthridge/splattercolor-screen-analysis](https://github.com/MaddyGuthridge/splattercolor-screen-analysis).
 
@@ -1026,7 +1026,9 @@ It is clear that these kinds of discussions, where disabled people are thrust in
 
 This is the unfortunate reality of inclusivity towards disabled people. So often, external forces push for compromises on efforts to include us, and so often those compromises end up making life worse for us. Obviously, the silly game with cephalopods is a relatively minor concern in the grand scheme of things, but the experience that the disabled Splatoon community has gone through has many parallels with our experiences in "the real world". To explain this, we need to briefly explore binary classification.
 
-Let's imagine we want to stop people from banning Splattercolor Screen unless they are sensitive to its effects. We would describe the way we enforce this goal as a "test", where if the user is determined to be banning Screen arbitrarily, the "test result" is a "positive". With this in mind, if a user wants to ban screen, has no valid reason to do so, and is caught by our system, then that case is a "true positive". If a user with a valid reason to ban Screen is successfully able to do so using our system, that would be a true negative. Both of those outcomes are the intended behaviour of our system. The problem is that any such system is imperfect, and so sometimes a user who wants to arbitrarily ban Screen would be allowed to (a false negative), and sometimes a user who needs to ban Screen for a "valid reason" is not able to (a false positive). As such, the goal when designing such a system is to maximise true positives and negatives, and to minimise false positives and negatives.
+Let's imagine we want to stop people from banning Splattercolor Screen unless they are sensitive to its effects. We would describe the way we enforce this goal as a "test", where if the user is determined to be banning Screen arbitrarily, the "test result" is a "positive". With this in mind, if a user wants to ban screen, has no valid reason[^5] to do so, and is caught by our system, then that case is a "true positive". If a user with a valid reason to ban Screen is successfully able to do so using our system, that would be a true negative. Both of those outcomes are the intended behaviour of our system. The problem is that any such system is imperfect, and so sometimes a user who wants to arbitrarily ban Screen would be allowed to (a false negative), and sometimes a user who needs to ban Screen for a valid reason is not able to (a false positive). As such, the goal when designing such a system is to maximise true positives and negatives, and to minimise false positives and negatives.
+
+[^5]: It should be noted that while I use "valid reason" to refer to the perspective of some community members that "you must only ban screen if it adversely impacts you due to sensory issues", this is a framing I personally disagree with. I am exploring this framing specifically to point out problems with it.
 
 The problem is that for any reasonably complex system, you cannot do both. Any effort to increase the number of true positives will inevitably also increase the number of false positives, and vice versa. Essentially, by making it harder for people to arbitrarily ban Screen, one also makes it harder for those who need to ban it to do so. This is especially challenging when it comes to disabled people, because we are often disproportionately affected by efforts to dissuade false negatives. For example, disabled folks who struggle with executive function will find it much more difficult to find the motivation to jump through hoops to get their needs met, and disabled folks with limited energy may be unable to muster up the effort required to perform said jumping. However difficult the acrobatics demanded of people cheating the system are, they will be multitudinously more challenging for disabled people.
 
@@ -1082,5 +1084,8 @@ There are an enormous number of people I would like to thank, who helped contrib
 - Sendou (the person), who took time out of his busy life to provide helpful data and insights into the Screen banning system.
 - The rest of the Sendou.ink team, who were receptive to feedback, and took the time to consider the needs of the disabled community while navigating this complex situation.
 
-## Footnotes
+## Changelog
 
+- *December 28th 2026*: correct typos, add footnote on the "valid reason" framing for Screen bans.
+
+## Footnotes
